@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fiber Solution</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg tc-navbar sticky-top">
+      <div class="container-fluid px-lg-4">
+        <!-- Brand -->
+        <a
+          class="navbar-brand d-flex align-items-center py-1"
+          href="index.html"
+        >
+          <img
+            src="images/logo.png"
+            height="48"
+            alt="TechCorner logo"
+            class="d-inline-block align-text-top w-auto"
+          />
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button
+          class="navbar-toggler tc-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mb-2 mb-lg-0"
+          >
+            <li class="nav-item">
+              <a
+                class="nav-link tc-nav-link active"
+                aria-current="page"
+                href="index.html"
+              >
+                Home
+              </a>
+            </li>
+
+            <!-- About Us Dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link tc-nav-link dropdown-toggle"
+                href="#about"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-auto-close="outside"
+                aria-expanded="false"
+              >
+                About Us
+              </a>
+              <ul
+                class="dropdown-menu tc-dropdown border-0 shadow-lg rounded-3 p-2"
+              >
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="core-values.html"
+                    >Core Values</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="our-goals.html"
+                    >Our Goals</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="need-of-hour.html"
+                    >Need of the Hour</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="genesis-of-techcorner.html"
+                    >Genesis of TechCorner</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <!-- Solutions Dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link tc-nav-link dropdown-toggle"
+                href="#services"
+                role="button"
+                data-bs-toggle="dropdown"
+                data-bs-auto-close="outside"
+                aria-expanded="false"
+              >
+                Solutions
+              </a>
+              <ul
+                class="dropdown-menu tc-dropdown border-0 shadow-lg rounded-3 p-2"
+              >
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="it-infrastructure.html"
+                  >
+                    IT Infrastructure Services
+                  </a>
+                </li>
+
+                <!-- Security Solutions Submenu -->
+                <li class="dropdown-submenu">
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2 dropdown-toggle d-flex justify-content-between align-items-center"
+                    href="#"
+                  >
+                    Security Solutions
+                  </a>
+                  <ul
+                    class="dropdown-menu tc-dropdown border-0 shadow-lg rounded-3 p-2"
+                  >
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="cctv.html"
+                        >CCTV</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="access-control.html"
+                        >Access Control</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="fire-alarm-system.html"
+                        >Fire Alarm Systems</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+
+                <!-- Audio & Video Solutions Submenu -->
+                <li class="dropdown-submenu">
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2 dropdown-toggle d-flex justify-content-between align-items-center"
+                    href="#"
+                  >
+                    Audio &amp; Video Solutions
+                  </a>
+                  <ul
+                    class="dropdown-menu tc-dropdown border-0 shadow-lg rounded-3 p-2"
+                  >
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="boardroom_integration.html"
+                        >BoardRoom Integration &amp; Automation</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="video-conferencing.html"
+                        >Video Conferencing</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="cbt-advance-classroom.html"
+                        >CBT Advance Class Room</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="video-wall.html"
+                        >Video Wall Solution</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+
+                <!-- Wi-Fi Solutions Submenu -->
+                <li class="dropdown-submenu">
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2 dropdown-toggle d-flex justify-content-between align-items-center"
+                    href="#"
+                  >
+                    Wi-Fi Solutions
+                  </a>
+                  <ul
+                    class="dropdown-menu tc-dropdown border-0 shadow-lg rounded-3 p-2"
+                  >
+                    <li>
+                      <a
+                        class="dropdown-item tc-dropdown-item rounded-2"
+                        href="wlan.html"
+                        >WLAN - Wireless Connections</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+
+                <li><hr class="dropdown-divider my-1 tc-divider" /></li>
+                <li>
+                  <a
+                    class="dropdown-item tc-dropdown-item rounded-2"
+                    href="fiber-solution.html"
+                  >
+                    Fiber Solutions
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link tc-nav-link" href="app-development.html"
+                >App Development</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link tc-nav-link" href="partners.html"
+                >Our Partners</a
+              >
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a
+                class="btn tc-nav-cta rounded-pill px-3 py-2 fw-semibold"
+                href="contact-us.html"
+              >
+                Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Fiber Solution section -->
+    <section
+      class="container my-5 py-3"
+      id="about"
+      style="scroll-margin-top: 5rem"
+    >
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6">
+          <h2 class="h4 fw-bold text-success text-uppercase mb-3">
+            Fiber Solutions
+          </h2>
+
+          <div class="d-flex flex-column">
+            <p class="fw-bold">Future proof fibre – optic cabling solutions</p>
+            <p class="text-muted">
+              It is almost impossible to overstate the importance of information
+              and its communication to any business at the outset of the 21st
+              century, when the accelerating pace of change makes it vital to
+              keep your finger on the pulse.
+            </p>
+            <p class="fw-bold">
+              Techcorner Solutions – gearing for growth from the word go
+            </p>
+            <p class="text-muted">
+              The volume and speed of information exchange has increased
+              exponentially in recent years – and there’s no reason to think
+              that growth will slow down. If anything, it’s likely to accelerate
+              – so a solution that’s adequate today could well be overwhelmed in
+              a frighteningly short time. That will mean ripping it out and
+              starting again – a process that incurs considerable cost,
+              disruption and worst of all, the dulling of your competitive edge.
+            </p>
+            <p class="text-muted">
+              That’s where our commitment to working in partnership with our
+              customers to plan ahead for increased information traffic is
+              invaluable. Rather than install what’s necessary now, we’ll
+              develop a bespoke, future-proof network that ensures the
+              information and therefore the income, will flow with the utmost
+              speed and efficiency long into the future.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm">
+            <img
+              src="images/fiber-2.jpg"
+              alt="img"
+              class="w-100 h-100 object-fit-cover object-position-center"
+              style="object-position: 50% 45%"
+            />
+          </div>
+        </div>
+        <div class="text-muted">
+          <p>
+            Welcome to the TechCorner Solutions, your one stop for fibre optic
+            installations, local area and wide area networks. We are dedicated
+            to you the customer; guiding you through the early development
+            stages of a fibre optic installation or network design and providing
+            the necessary technical and logistic expertise to deliver tailor
+            made solutions anywhere in the India.
+          </p>
+          <p>
+            TechCorner Solutions operate in India. We specialise in the design
+            and engineering of fibre optic installations to support analogue and
+            digital services and IP networks. Over the years our fibre optic
+            installations have served many applications , LANs, WANs and storage
+            area networks, through to disaster recovery schemes and
+            mission/safety critical industrial control systems.
+          </p>
+          <p>
+            In addition to providing complete ‘turn key’ solutions, we offer a
+            skills based service whereby we ‘top up’ the capabilities of our
+            customers organisation. Thus we provide only the skills and services
+            necessary to enable them to provide the complete solution to their
+            clients. This can range from the provision of specialist services
+            such as fibre optic splicing and testing, to the completion of fibre
+            optic installations designed by our customer.
+          </p>
+          <p>
+            Please have a look around the site and contact us directly if you
+            require any further information.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer section -->
+    <footer class="tc-footer pt-5 pb-4 mt-5">
+      <div class="container">
+        <div class="tc-footer-cta rounded-4 p-4 p-md-5 mb-5">
+          <div class="row align-items-center g-4 text-center text-lg-start">
+            <div class="col-12 col-lg-8">
+              <span
+                class="tc-footer-badge d-inline-block rounded-pill px-3 py-1 fw-semibold mb-3"
+              >
+                Partner With Us
+              </span>
+              <h2 class="h3 fw-bold text-white mb-2">
+                15+ Years of Proven Excellence. Built for What’s Next.
+              </h2>
+              <p class="tc-footer-cta-text mb-0">
+                For over 15 years, TechCorner Solutions has been the trusted IT
+                infrastructure partner behind leading businesses pan-India. What
+                began in 2011 has evolved into a powerhouse of enterprise IT
+                hardware, cloud-ready infrastructure, and lifecycle
+                management—and we’re only accelerating.
+              </p>
+            </div>
+            <div class="col-12 col-lg-4 text-lg-end">
+              <a
+                href="#contact"
+                class="btn tc-footer-btn btn-lg px-4 py-2 rounded-pill fw-semibold d-inline-flex align-items-center gap-2"
+              >
+                Send a message
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Footer Row -->
+        <div class="row align-items-center g-4 pb-4 tc-footer-divider">
+          <!-- Brand Logo -->
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <a
+              class="tc-footer-logo logo-surface d-inline-block rounded-3 py-1"
+              href="#"
+            >
+              <img
+                src="images/logo.png"
+                height="60"
+                alt="TechCorner Solutions logo"
+                class="d-block w-auto blended-logo"
+              />
+            </a>
+            <p class="tc-footer-tagline small mt-3 mb-0">
+              Headquartered in Mumbai &bull; Serving enterprises pan-India since
+              2011.
+            </p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="col-12 col-md-4">
+            <ul
+              class="list-unstyled d-flex flex-wrap justify-content-center gap-3 gap-lg-4 mb-0"
+            >
+              <li><a href="#about" class="tc-footer-link">About Us</a></li>
+              <li><a href="#services" class="tc-footer-link">Services</a></li>
+              <li><a href="#privacy" class="tc-footer-link">Privacy</a></li>
+              <li><a href="#terms" class="tc-footer-link">Terms of Use</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Icon Buttons -->
+          <div class="col-12 col-md-4">
+            <div
+              class="d-flex justify-content-center justify-content-md-end gap-2"
+            >
+              <a href="#" class="tc-social-btn" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" class="tc-social-btn" aria-label="Twitter">
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a href="#" class="tc-social-btn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="#" class="tc-social-btn" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright Bar -->
+        <div
+          class="pt-4 d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-center text-md-start"
+        >
+          <small class="tc-footer-copy">
+            &copy; 2026 TechCorner Solutions. All Rights Reserved.
+          </small>
+          <small class="tc-footer-copy">
+            IT Infrastructure &bull; Lifecycle Management &bull; Certified
+            E-Waste (ITAD)
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      document.querySelectorAll(".dropdown-submenu > a").forEach((item) => {
+        item.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+
+          const submenu = item.nextElementSibling;
+          // Close other open submenus in the same dropdown
+          item
+            .closest(".dropdown-menu")
+            .querySelectorAll(".dropdown-submenu > .dropdown-menu.show")
+            .forEach((openMenu) => {
+              if (openMenu !== submenu) openMenu.classList.remove("show");
+            });
+
+          submenu.classList.toggle("show");
+        });
+      });
+    </script>
+  </body>
+</html>
